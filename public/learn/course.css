@@ -262,7 +262,7 @@ ul {
   .history div {
     padding: 4px 0 6px 20px;
     display: grid;
-    grid-template-columns: 86px 1fr;
+    grid-template-columns: minmax(90px, 30%) 1fr;
     align-items: baseline;
   }
   .history span {
@@ -270,6 +270,7 @@ ul {
     margin: 0;
   }
   .history b {
+    overflow-wrap: anywhere;
     margin: 0;
     font-size: 15px;
   }
@@ -310,6 +311,7 @@ ul {
 }
 
 .history {
+  margin-top: 44px;
   column-gap: 36px;
   row-gap: 16px;
   border-top: 0;

@@ -1,6 +1,6 @@
 # Fieldnotes AI · Mr Yak
 
-[**Portfolio**](https://mryakbuilds.github.io/fieldnotes-ai/) · [**Prompt Lab**](https://mryakbuilds.github.io/fieldnotes-ai/rsi/) · [**Industrial inspection**](https://mryakbuilds.github.io/fieldnotes-ai/inspection/) · [2026 H2 research notes](docs/research-2026-h2.md)
+[**Lab notebook**](https://mryakbuilds.github.io/fieldnotes-ai/) · [**Prompt Lab**](https://mryakbuilds.github.io/fieldnotes-ai/rsi/) · [**Industrial inspection**](https://mryakbuilds.github.io/fieldnotes-ai/inspection/) · [2026 H2 research notes](docs/research-2026-h2.md)
 
 ## When should a lead change specialists?
 
@@ -52,15 +52,13 @@ Two claims compete for a single balance. Follow a CSV reconciliation, a scoped L
 
 ## From classifiers to agents
 
-[Ten interactive lessons · 双语学习路线](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [Reproduce locally](labs/)
+[Ten interactive lessons · 双语交互实验](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [Reproduce locally](labs/)
 
-[2022–24 graduate study](https://mryakbuilds.github.io/fieldnotes-ai/learn/) · [June 2025 to present](https://mryakbuilds.github.io/fieldnotes-ai/learn/#recent)
-
-I studied traditional Chinese medicine datasets, medicinal material images and MRI classification. After working in e-commerce, I began exploring language models and LangChain in 2025. These December 2026 labs reconstruct specific questions from that path.
+[Advanced experiments](https://mryakbuilds.github.io/fieldnotes-ai/learn/#recent) cover policy retrieval, human review and model evaluation.
 
 [Clean duplicate records](labs/alignment.py), [check SKU and market evidence](labs/listings.py) or [shift text annotations by a row](https://mryakbuilds.github.io/fieldnotes-ai/learn/#pair). The latter drops fusion from 331 to 237 correct out of 360. The input is a digits proxy, with no medical images.
 
-Reverse a route, shift a digit, separate synthetic subjects and test a Transformer with and without position signals. Send the resulting metrics through LangChain and a LangGraph review workflow. These are December 2026 reproductions of study topics.
+Reverse a route, shift a digit, separate synthetic subjects and test a Transformer with and without position signals. Send the resulting metrics through LangChain and a LangGraph review workflow.
 
 ## Can an agent learn to review its own claims?
 
