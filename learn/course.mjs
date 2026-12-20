@@ -83,6 +83,7 @@ function render() {
     ['2026.12',link('../returns/memory.html',t('规则漂移与长期记忆','Drift and long-term memory')),t('纽约市调整出租车收费后，直接覆盖模型会怎样？我用六个月的 TLC 公开记录，比较冻结、覆盖、混合回放和按日期取版。试试把更新推迟 30 天，观察旧策略还会用多久。','I replayed six months of NYC TLC records and compared freezing, overwriting, pooling old and new data, and dated versions. Try delaying updates by 30 days.')],
     ['2026.12',link('../returns/conflict.html',t('选择性遗忘与规则冲突','Selective forgetting and conflicting versions')),t('我对照 10 个 IANA 版本，发现同一地区的旧版和新版可能一致，中间一版却相差一小时。试着只保留两份常用日历，再切断档案查询，看主控何时必须暂停回答。','I compared ten IANA releases. Earlier and later releases can agree while a short-lived change differs by an hour. Try limiting the cache to two calendars and taking the archive offline.')],
     ['2026.12',link('../returns/meta.html',t('元认知与求助决策','Metacognition and deferral')),t('在商品搜索里，初判错了，读更多详情就能改对吗？把一次误判的代价从 2 调到 4，观察主控改变了哪些决定。再看同样的查证次数，如果随机分给不同商品，预期会错多少单。','Does reading a longer listing fix a bad match? Raise the price of one mistake from 2 to 4. Compare the router with random assignment at the same number of checks.')],
+    ['2026.12',link('../returns/profiles.html',t('动态能力画像与专家退化','Updating expert profiles')),t('三位专家预测同一批商品的下周订单数。把周报推迟，看看主控还会不会在同一周更换专家。再揭晓实际误差，判断这次换人值不值。','Three specialists predict orders next week. Delay the feedback, inspect the handoff, then reveal actual errors to see whether switching helped.')],
   ]
   const lessons = [
     [
