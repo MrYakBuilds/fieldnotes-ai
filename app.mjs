@@ -93,16 +93,16 @@ function render() {
  <nav><a href="./learn/">${t('实验课', 'Labs')}</a><a href="#work">${t('项目', 'Projects')}</a><a href="#notes">${t('博客', 'Writing')}</a><a href="#about">${t('关于本站', 'About')}</a></nav>
  <div class="utils"><button id="lang">${t('EN', '中文')}</button>${link(hub, 'GitHub')}</div></header>
  <main><div class="hero"><div>
- <div class="status"><i></i>${t('工程笔记与交互实验', 'Engineering notes & interactive labs')}</div>
+ <div class="status"><i></i>${t('多智能体系统与工业视觉', 'AI agents & industrial vision')}</div>
  <h1><span>${t('你好，我是', 'Hello, I’m')}</span>Mr Yak<em>.</em></h1>
- <p class="intro">${t('把一张图片平移一个像素，或把一列标注错开一行，模型的答案会变吗？这里记录我在计算机视觉和 Agent 系统里遇到的错误。你可以改动输入，亲手复查结果。', 'Shift an image by one pixel or its label by one row. Does the prediction change? These are my notes on failures in computer vision and AI agents. Change the inputs and check the results yourself.')}</p>
- <div class="actions"><a class="primary" href="./returns/profiles.html">${t('看主控何时更换专家', 'When should the lead switch experts?')} <b>↗</b></a><a class="textlink" href="./learn/">${t('打开十节实验课', 'Explore 10 labs')} →</a></div></div>
+ <p class="intro">${t('我研究如何在有限的复核预算下减少 AI 系统的误判。在多智能体系统中，我评估何时查证、何时转交专家。在工业质检中，我衡量增加人工复核能减少多少漏检。', 'I study how to reduce errors when review capacity is limited. For AI agents, I test when to verify evidence or call a specialist. For industrial inspection, I measure how many missed defects an extra round of review can catch.')}</p>
+ <div class="actions"><a class="primary" href="./returns/profiles.html">${t('查看专家调度实验', 'Explore expert routing')} <b>↗</b></a><a class="textlink" href="./learn/">${t('浏览交互实验', 'Browse labs')} →</a></div></div>
  <figure class="figure"><canvas width="540" height="404" aria-label="Interactive 3D trefoil"></canvas><figcaption class="caption"><span><b>FIG. 01</b> / TREFOIL</span><span>↔ ${t('拖动旋转', 'DRAG TO ROTATE')}</span></figcaption></figure></div>
- <section id="path"><div class="section"><h2>${t('动手实验','Hands-on labs')}</h2><a class="textlink" href="./learn/">${t('全部十课','All ten labs')} →</a></div>
+ <section id="path"><div class="section"><h2>${t('交互实验','Interactive labs')}</h2><a class="textlink" href="./learn/">${t('全部十课','All ten labs')} →</a></div>
  ${[
- ['cnn',t('向右平移一个像素，哪个模型更稳？','Which model handles a one-pixel shift better?'),'CNN'],
- ['pair',t('标注错开一行，图文融合还有用吗？','What if every image gets the next label?'),t('图文对齐','Alignment')],
- ['listing',t('昨天的包装规格，今天还能用吗？','Is yesterday’s pack size still valid?'),'LangChain']
+ ['cnn',t('图像平移对分类准确率的影响','Image shifts and classification accuracy'),'CNN'],
+ ['pair',t('图文标注错位与融合误差','Misaligned annotations and fusion errors'),t('图文对齐','Alignment')],
+ ['listing',t('商品规格核验与证据有效期','Product specifications and evidence validity'),'LangChain']
  ].map(([id,label,tech],j)=>`<a class="row" href="./learn/#${id}"><small>0${j+1}</small><span>${label}</span><b class="meta">${tech}</b>↗</a>`).join('')}</section>
  <section id="returns"><div class="section"><h2>Return Ops</h2>${link(hub+'/return-ops',t('项目源码','Source'))}</div>
  <p>${t('一张实付 120 元的订单，同时收到 76 元和 68 元两笔退款申请。两位审核人分别看都觉得可以批准。系统怎样避免多退 24 元？','Two reviewers see claims for CNY 76 and 68 on the same CNY 120 order. Each claim fits the balance on its own. What keeps the system from refunding CNY 24 too much?')}</p>
@@ -129,7 +129,7 @@ function render() {
    )
    .reverse()
    .join('')}</section>
- <section id="about" class="about"><h2><img src="mr-yak.webp" width="84" height="84" alt="Mr Yak">${t('关于本站', 'About this site')}</h2><div><p>${t('这里是 Mr Yak 的公开实验笔记。每篇从一个可以验证的问题出发，记录使用的数据、对照方法和失败案例。如果你发现另一种解释，欢迎带着样例来讨论。', 'This is Mr Yak’s open lab notebook. Each entry starts with a testable question and follows the data, comparisons and failures. If you see another explanation, bring an example to the discussion.')}</p>${link(hub, 'GitHub @MrYakBuilds')} &nbsp; · &nbsp; ${link(repo + '/issues', t('项目讨论', 'Discussions'))}</div></section></main>
+ <section id="about" class="about"><h2><img src="mr-yak.webp" width="84" height="84" alt="Mr Yak">${t('关于本站', 'About this site')}</h2><div><p>${t('这里记录我如何评估模型的决策。以商品匹配为例，模型给自己的判断打了高分，实际有多可靠？在 320 条测试记录中，Qwen3-4B 有 171 次自评分数达到 90% 以上，其中 52 次判断错误。你可以查看逐条结果，调整误判和查证的代价，再比较不同策略。','I use this notebook to examine model decisions. In a test of 320 product matches, Qwen3-4B gave 171 of its own decisions a score of at least 90%. It got 52 of those wrong. Inspect the individual cases and change the cost of mistakes and verification to compare policies.')}</p><a href="./returns/meta.html">${t('查看商品匹配实验','Explore product matching')} →</a> &nbsp; · &nbsp; ${link(repo + '/issues', t('项目讨论', 'Discussions'))}</div></section></main>
  <footer><span>© 2026 Mr Yak</span><a href="#top">${t('回到顶部', 'Back to top')} ↑</a></footer>`
   sculpture($('.figure canvas'))
   cards()
