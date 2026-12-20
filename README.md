@@ -2,6 +2,12 @@
 
 [**Portfolio**](https://mryakbuilds.github.io/fieldnotes-ai/) · [**Prompt Lab**](https://mryakbuilds.github.io/fieldnotes-ai/rsi/) · [**Industrial inspection**](https://mryakbuilds.github.io/fieldnotes-ai/inspection/) · [2026 H2 research notes](docs/research-2026-h2.md)
 
+## When should a lead change specialists?
+
+[Replay 60 retail weeks](https://mryakbuilds.github.io/fieldnotes-ai/returns/profiles.html) · [Experiment and sources](https://github.com/MrYakBuilds/return-ops/blob/main/study/PROFILES.md)
+
+Three demand forecasters work on separate order-frequency bands. Replay delayed feedback from UCI Online Retail II, audit deterioration alerts and compare the routing rule with Qwen3-4B.
+
 ## When should an agent ask for help?
 
 [Try the routing lab](https://mryakbuilds.github.io/fieldnotes-ai/returns/meta.html) · [Data and reproduction](https://github.com/MrYakBuilds/return-ops/blob/main/study/META.md)
