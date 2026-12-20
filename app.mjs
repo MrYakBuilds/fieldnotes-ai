@@ -90,22 +90,22 @@ function render() {
   document.title = 'Mr Yak — ' + t('Agent 工程与计算机视觉', 'Agent Engineering & Computer Vision')
   $('#root').innerHTML = `
  <header id="top"><a class="brand" href="#top"><img src="mr-yak.webp" alt="" width="34" height="34">Mr Yak</a>
- <nav><a href="./learn/">${t('学习路线', 'Learning path')}</a><a href="#work">${t('项目', 'Projects')}</a><a href="#notes">${t('博客', 'Writing')}</a><a href="#about">${t('关于我', 'About')}</a></nav>
+ <nav><a href="./learn/">${t('实验课', 'Labs')}</a><a href="#work">${t('项目', 'Projects')}</a><a href="#notes">${t('博客', 'Writing')}</a><a href="#about">${t('关于本站', 'About')}</a></nav>
  <div class="utils"><button id="lang">${t('EN', '中文')}</button>${link(hub, 'GitHub')}</div></header>
  <main><div class="hero"><div>
- <div class="status"><i></i>${t('正在寻找 Agent 工程师机会', 'Open to agent engineering roles')}</div>
+ <div class="status"><i></i>${t('工程笔记与交互实验', 'Engineering notes & interactive labs')}</div>
  <h1><span>${t('你好，我是', 'Hello, I’m')}</span>Mr Yak<em>.</em></h1>
- <p class="intro">${t('硕士期间，我做中药材识别和 MRI 图像分类。做过电商后，我常拿一个问题测试模型：引用的规格表没错，但说的是同一款商品吗？现在我做检索、证据核验和 Agent 评估。', 'I studied medicinal material recognition and MRI classification. E-commerce gave me a new question. What if the evidence is accurate but describes a different product? I build and evaluate research agents.')}</p>
- <div class="actions"><a class="primary" href="./returns/profiles.html">${t('看主控何时更换专家', 'When should the lead switch experts?')} <b>↗</b></a><a class="textlink" href="./learn/">${t('我的经历与十节实验', 'Timeline and 10 labs')} →</a></div></div>
+ <p class="intro">${t('把一张图片平移一个像素，或把一列标注错开一行，模型的答案会变吗？这里记录我在计算机视觉和 Agent 系统里遇到的错误。你可以改动输入，亲手复查结果。', 'Shift an image by one pixel or its label by one row. Does the prediction change? These are my notes on failures in computer vision and AI agents. Change the inputs and check the results yourself.')}</p>
+ <div class="actions"><a class="primary" href="./returns/profiles.html">${t('看主控何时更换专家', 'When should the lead switch experts?')} <b>↗</b></a><a class="textlink" href="./learn/">${t('打开十节实验课', 'Explore 10 labs')} →</a></div></div>
  <figure class="figure"><canvas width="540" height="404" aria-label="Interactive 3D trefoil"></canvas><figcaption class="caption"><span><b>FIG. 01</b> / TREFOIL</span><span>↔ ${t('拖动旋转', 'DRAG TO ROTATE')}</span></figcaption></figure></div>
- <section id="path"><div class="section"><h2>${t('学习与实践','My path')}</h2><a class="textlink" href="./learn/#recent">${t('近期经历','Recent work')} →</a></div>
+ <section id="path"><div class="section"><h2>${t('动手实验','Hands-on labs')}</h2><a class="textlink" href="./learn/">${t('全部十课','All ten labs')} →</a></div>
  ${[
- ['2022–2024','catalog',t('硕士研究 / 中医药数据清洗、中药材识别与 MRI 分类','Graduate study / Data cleaning, medicinal materials and MRI')],
- ['2025','listing',t('电商经历 / 开始学习大模型与 LangChain','E-commerce / Studying LLMs and LangChain')],
- ['2026','graph',t('Agent 工程 / 检索、证据复核与提示词评估','Agent engineering / Retrieval, review and prompt evaluation')]
- ].map(([date,id,label])=>`<a class="row" href="./learn/#${id}"><small>${date}</small><span>${label}</span><b class="meta">${t('2026 复现','2026 lab')}</b>↗</a>`).join('')}</section>
+ ['cnn',t('向右平移一个像素，哪个模型更稳？','Which model handles a one-pixel shift better?'),'CNN'],
+ ['pair',t('标注错开一行，图文融合还有用吗？','What if every image gets the next label?'),t('图文对齐','Alignment')],
+ ['listing',t('昨天的包装规格，今天还能用吗？','Is yesterday’s pack size still valid?'),'LangChain']
+ ].map(([id,label,tech],j)=>`<a class="row" href="./learn/#${id}"><small>0${j+1}</small><span>${label}</span><b class="meta">${tech}</b>↗</a>`).join('')}</section>
  <section id="returns"><div class="section"><h2>Return Ops</h2>${link(hub+'/return-ops',t('项目源码','Source'))}</div>
- <p>${t('2026 年 12 月，把电商经历中的问题做成一套可部署到本地的售后工具。两笔退款分别是 76 元和 68 元，订单实付 120 元。如何避免两笔都被批准？','December 2026. Two claims of CNY 76 and 68 on one CNY 120 order. Three local tools explore how to avoid approving both.')}</p>
+ <p>${t('一张实付 120 元的订单，同时收到 76 元和 68 元两笔退款申请。两位审核人分别看都觉得可以批准。系统怎样避免多退 24 元？','Two reviewers see claims for CNY 76 and 68 on the same CNY 120 order. Each claim fits the balance on its own. What keeps the system from refunding CNY 24 too much?')}</p>
  ${[
  ['ledger',t('电商对账 / 多笔申请共享订单余额','Order reconciliation / Shared balances'),'SQLite'],
  ['policy',t('条款检索 / 选择有效版本，保留冲突证据','Policy search / Conflicting sources'),'LangChain'],
@@ -129,7 +129,7 @@ function render() {
    )
    .reverse()
    .join('')}</section>
- <section id="about" class="about"><h2><img src="mr-yak.webp" width="84" height="84" alt="Mr Yak">${t('关于我', 'About me')}</h2><div><p>${t('我在寻找 Agent 工程师岗位，关注工具调用、检索评估和人机协作。这个站点是我的公开实验记录。我记录模型如何核对证据、什么时候需要人工复核，以及改动后哪些旧题做错了。欢迎在 GitHub 上讨论项目或联系我。', 'I’m looking for an agent engineering role, with a focus on tool use, retrieval evaluation and human review. This is my public lab notebook. I document evidence checks, handoffs to people and regressions. Find me on GitHub to discuss the work.')}</p>${link(hub, 'GitHub @MrYakBuilds')} &nbsp; · &nbsp; ${link(repo + '/issues', t('项目讨论', 'Discussions'))}</div></section></main>
+ <section id="about" class="about"><h2><img src="mr-yak.webp" width="84" height="84" alt="Mr Yak">${t('关于本站', 'About this site')}</h2><div><p>${t('这里是 Mr Yak 的公开实验笔记。每篇从一个可以验证的问题出发，记录使用的数据、对照方法和失败案例。如果你发现另一种解释，欢迎带着样例来讨论。', 'This is Mr Yak’s open lab notebook. Each entry starts with a testable question and follows the data, comparisons and failures. If you see another explanation, bring an example to the discussion.')}</p>${link(hub, 'GitHub @MrYakBuilds')} &nbsp; · &nbsp; ${link(repo + '/issues', t('项目讨论', 'Discussions'))}</div></section></main>
  <footer><span>© 2026 Mr Yak</span><a href="#top">${t('回到顶部', 'Back to top')} ↑</a></footer>`
   sculpture($('.figure canvas'))
   cards()
